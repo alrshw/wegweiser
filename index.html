@@ -4,7 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Ideen, Lernstrategien und Arbeitsblätter für deinen eigenen Lernweg.">
-  <meta name="theme-color" content="#f6f5ef">
+  <meta name="theme-color" content="#245c4e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Wegweiser">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="wegweiser-icon.svg">
+  <link rel="apple-touch-icon" href="wegweiser-180.png">
   <title>Wegweiser für das Lernen</title>
   <style>
     :root { color-scheme: light; --ink: #223b38; --muted: #526661; --green: #245c4e; --lime: #d7e99d; --paper: #f6f5ef; --line: #dce3da; }
@@ -17,6 +22,8 @@
     header { border-bottom: 1px solid var(--line); }
     .nav { min-height: 80px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
     .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 750; line-height: 1.2; letter-spacing: -.03em; }
+    .brand-name { display: block; font-size: 1.1rem; }
+    .brand-subtitle { display: block; margin-top: 2px; font-size: .75rem; font-weight: 600; color: var(--muted); }
     .brand-icon { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; background: var(--green); color: white; border-radius: 13px; }
     .brand-icon svg { width: 32px; height: 32px; }
     nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: .88rem; font-weight: 650; }
@@ -98,7 +105,7 @@
             <circle cx="20" cy="20" r="1.7" fill="#245C4E"/>
           </svg>
         </span>
-        <span>Wegweiser<br>für das Lernen</span>
+        <span><span class="brand-name">Wegweiser</span><span class="brand-subtitle">für das Lernen</span></span>
       </a>
       <nav aria-label="Hauptnavigation">
         <a href="#lernen-verstehen">Lernen verstehen</a>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#336e5c"/>
+      <stop offset="1" stop-color="#173f37"/>
+    </linearGradient>
+    <linearGradient id="needle" x1="166" y1="348" x2="345" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a9cd8c"/>
+      <stop offset="1" stop-color="#edf6d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#background)"/>
+  <circle cx="256" cy="256" r="189" fill="none" stroke="#b8d7a2" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="256" cy="256" r="163" fill="#f3f6e8" fill-opacity=".08" stroke="#d7e99d" stroke-width="4"/>
+  <circle cx="256" cy="256" r="139" fill="none" stroke="#e4f0cf" stroke-opacity=".45" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+  <g stroke="#d7e99d" stroke-linecap="round" stroke-width="5">
+    <path d="M256 104v18M256 390v18M104 256h18M390 256h18"/>
+  </g>
+  <path d="M336 146 290 280 176 366l46-134 114-86Z" fill="url(#needle)"/>
+  <path d="m176 366 114-86-68-48-46 134Z" fill="#86b781"/>
+  <circle cx="256" cy="256" r="16" fill="#245c4e" stroke="#f3f6e8" stroke-width="4"/>
+  <path d="M367 111v16m-8-8h16M139 370v12m-6-6h12" stroke="#e3b187" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="373" cy="365" r="4" fill="#e3b187"/>
+</svg>
