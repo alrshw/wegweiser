@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ideen, Lernstrategien und Arbeitsblätter für deinen eigenen Lernweg.">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>Wegweiser für das Lernen</title>
+  <style>
+    :root { color-scheme: light; --ink: #223b38; --muted: #526661; --green: #245c4e; --lime: #d7e99d; --paper: #f6f5ef; --line: #dce3da; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #d88a4d; outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .nav { min-height: 80px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 750; line-height: 1.2; letter-spacing: -.03em; }
+    .brand-icon { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; background: var(--green); color: white; border-radius: 13px; }
+    .brand-icon svg { width: 32px; height: 32px; }
+    nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: .88rem; font-weight: 650; }
+    nav a { text-decoration: none; }
+    nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 52px; align-items: center; padding: 48px 0 56px; }
+    .eyebrow { color: var(--green); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { line-height: 1.12; letter-spacing: -.045em; }
+    h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); margin: 14px 0 18px; max-width: 700px; }
+    h1 span { color: #588466; }
+    .lead { max-width: 560px; font-size: clamp(1.05rem, 1.6vw, 1.2rem); color: var(--muted); }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 14px 20px; margin-top: 16px; background: var(--green); color: white; border-radius: 9px; font-weight: 700; text-decoration: none; }
+    .button:hover { background: #193f36; }
+    .hero-art { position: relative; display: grid; place-items: center; min-height: 260px; overflow: hidden; background: #dfead7; border-radius: 48% 52% 43% 57% / 49% 42% 58% 51%; }
+    .hero-art svg { width: min(80%, 260px); height: auto; }
+    .art-label { position: absolute; bottom: 22px; right: 12px; padding: 8px 13px; background: #fff; border-radius: 10px; box-shadow: 0 8px 30px #244a3420; font-size: .82rem; font-weight: 700; transform: rotate(-4deg); }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 28px; }
+    .section-heading h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin: 8px 0 0; }
+    .section-heading p { max-width: 410px; color: var(--muted); margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { position: relative; display: flex; flex-direction: column; min-height: 260px; padding: 26px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 14px 36px #193f3612; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; }
+    .number { color: #8b9b91; font-size: .8rem; font-weight: 700; }
+    .card h3 { font-size: 1.35rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: .95rem; margin-bottom: 20px; }
+    .card-link { margin-top: auto; color: var(--green); font-size: .9rem; font-weight: 750; }
+    .topics { padding: 48px 0 56px; border-top: 1px solid var(--line); }
+    .topics .card { min-height: 220px; background: #e8f0df; border-color: transparent; }
+    .topics .card-top { margin-bottom: 20px; }
+    .content { background: #fff; border-block: 1px solid var(--line); }
+    .more-summary { padding: 22px 0; color: var(--green); font-weight: 750; cursor: pointer; }
+    .more-summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .content-section { padding: 76px 0; scroll-margin-top: 20px; }
+    .content-section + .content-section { border-top: 1px solid var(--line); }
+    .content-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 70px; }
+    .content h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 12px 0 18px; }
+    .content p { color: var(--muted); }
+    .steps { display: grid; gap: 14px; }
+    .step { padding: 20px 22px; border-radius: 12px; background: #f6f8f2; }
+    .step h3 { margin: 0 0 8px; font-size: 1.05rem; letter-spacing: -.02em; }
+    .step p { margin: 0; font-size: .95rem; }
+    .worksheet { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 28px; background: #e8f0df; border-radius: 16px; }
+    .worksheet h3 { font-size: 1.5rem; margin-bottom: 10px; }
+    .worksheet p { margin-bottom: 0; }
+    .note { font-size: .84rem; margin-top: 14px !important; }
+    .closing { padding: 45px 0; text-align: center; }
+    .closing p { color: var(--muted); margin: 0; }
+    .closing strong { display: block; color: var(--green); font-size: clamp(1.7rem, 4vw, 2.6rem); letter-spacing: -.04em; line-height: 1.2; margin-bottom: 10px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 750px) {
+      .wrap { width: min(100% - 36px, 1120px); }
+      .nav { padding: 18px 0; align-items: flex-start; flex-direction: column; gap: 16px; }
+      nav { gap: 10px 18px; }
+      .hero { grid-template-columns: 1fr; gap: 25px; padding: 40px 0 45px; }
+      .hero-art { min-height: 190px; }
+      .hero-art svg { max-width: 190px; }
+      .section-heading { display: block; }
+      .section-heading p { margin-top: 12px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 0; }
+      .card-top { margin-bottom: 20px; }
+      .content-grid { grid-template-columns: 1fr; gap: 22px; }
+      .content-section { padding: 58px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#start">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="15" stroke="#D7E99D" stroke-width="1.5"/>
+            <path d="M25.8 12.2 22 22l-7.8 5.8L18 18l7.8-5.8Z" fill="#F6F5EF"/>
+            <path d="M14.2 27.8 22 22l-4-4-3.8 9.8Z" fill="#A3C58B"/>
+            <circle cx="20" cy="20" r="1.7" fill="#245C4E"/>
+          </svg>
+        </span>
+        <span>Wegweiser<br>für das Lernen</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#lernen-verstehen">Lernen verstehen</a>
+        <a href="#weitere-ideen">Weitere Ideen &amp; Materialien</a>
+      </nav>
+    </div>
+  </header>
+  <main id="start">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <div class="eyebrow">Dein Weg · Dein Tempo</div>
+          <h1 id="hero-title">Lernen beginnt <span>mit deinem Weg.</span></h1>
+          <p class="lead">Entdecke, wie Lernen funktioniert – und finde heraus, was dich auf deinem eigenen Lernweg unterstützt.</p>
+          <a class="button" href="#lernen-verstehen">Lernen verstehen <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="151" fill="#F6F5EF" stroke="#90AC8F" stroke-width="2"/>
+            <circle cx="200" cy="200" r="120" stroke="#CBDCC6" stroke-width="2" stroke-dasharray="3 9"/>
+            <path d="M200 84v17M200 299v17M84 200h17M299 200h17" stroke="#6D9077" stroke-width="4" stroke-linecap="round"/>
+            <path d="M252 135l-32 84-72 46 32-84 72-46Z" fill="#245C4E"/>
+            <path d="M148 265l72-46-40-38-32 84Z" fill="#A3C58B"/>
+            <circle cx="200" cy="200" r="9" fill="#F6F5EF"/>
+            <path d="M80 314c25 15 57 21 84 19M299 79l8-8m3 19 10-1M78 105l-7-8" stroke="#D18E61" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="317" cy="293" r="6" fill="#D18E61"/>
+          </svg>
+          <div class="art-label">Schritt für Schritt ✦</div>
+        </div>
+      </section>
+      <section class="topics" id="lernen-verstehen" aria-labelledby="lernen-verstehen-title">
+        <div class="section-heading">
+          <div><div class="eyebrow">Wissen für deinen Lernweg</div><h2 id="lernen-verstehen-title">Lernen verstehen</h2></div>
+          <p>Wie funktioniert Lernen eigentlich? Entdecke drei Themen und Fragen, die dir helfen, über dein eigenes Lernen nachzudenken.</p>
+        </div>
+        <div class="cards">
+          <a class="card" href="lernen-verstehen.html#gehirn">
+            <div class="card-top"><span class="number">THEMA 01</span><span aria-hidden="true">↗</span></div>
+            <h3>Wie lernt unser Gehirn?</h3>
+            <p>Wie Aufmerksamkeit, Gedächtnis und Schlaf beim Lernen zusammenwirken.</p>
+            <span class="card-link">Thema entdecken <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="card" href="lernen-verstehen.html#wiederholen">
+            <div class="card-top"><span class="number">THEMA 02</span><span aria-hidden="true">↗</span></div>
+            <h3>Vergessen und Wiederholen</h3>
+            <p>Warum Vergessen normal ist und wie verteiltes Wiederholen helfen kann.</p>
+            <span class="card-link">Thema entdecken <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="card" href="lernen-verstehen.html#aktiv">
+            <div class="card-top"><span class="number">THEMA 03</span><span aria-hidden="true">↗</span></div>
+            <h3>Aktiv statt passiv lernen</h3>
+            <p>Wie du Wissen selbst abrufst, statt es nur wiederzuerkennen.</p>
+            <span class="card-link">Thema entdecken <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+    </div>
+    <details class="content" id="weitere-ideen">
+      <summary class="wrap more-summary">Weitere Ideen &amp; Materialien</summary>
+      <section class="content-section wrap" id="organisieren" aria-labelledby="organisieren-title">
+        <div class="content-grid">
+          <div><div class="eyebrow">01 · Organisieren</div><h2 id="organisieren-title">Ein guter Anfang zählt.</h2><p>Du musst nicht alles auf einmal schaffen. Ein kleiner, klarer Plan macht den ersten Schritt leichter.</p></div>
+          <div class="steps">
+            <div class="step"><h3>1. Ziel wählen</h3><p>Was möchtest du heute schaffen? Formuliere es möglichst konkret, zum Beispiel: „Ich löse drei Aufgaben zur Prozentrechnung.“</p></div>
+            <div class="step"><h3>2. Zeit einplanen</h3><p>Überlege, wann du anfangen möchtest und wie viel Zeit du ungefähr brauchst. Plane auch eine Pause ein.</p></div>
+            <div class="step"><h3>3. Zurückblicken</h3><p>Was hat geklappt? Was möchtest du beim nächsten Mal anders machen? Auch ein kleiner Fortschritt zählt.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="content-section wrap" id="strategien" aria-labelledby="strategien-title">
+        <div class="content-grid">
+          <div><div class="eyebrow">02 · Lernstrategien</div><h2 id="strategien-title">Finde heraus, was dir hilft.</h2><p>Nicht jede Methode passt zu jedem Thema. Probiere aus und beobachte, womit du gut zurechtkommst.</p></div>
+          <div class="steps">
+            <div class="step"><h3>In eigenen Worten erklären</h3><p>Erkläre ein Thema laut oder schriftlich, als würdest du es jemand anderem zeigen. Wo fehlen dir noch Worte?</p></div>
+            <div class="step"><h3>Wissen abrufen</h3><p>Schließe deine Unterlagen und notiere, woran du dich erinnerst. Vergleiche anschließend und ergänze, was fehlt.</p></div>
+            <div class="step"><h3>Mit Abstand wiederholen</h3><p>Schau dir den Stoff nicht nur einmal an. Wiederhole ihn an mehreren Tagen und prüfe dabei, was du noch weißt.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="content-section wrap" id="arbeitsblaetter" aria-labelledby="arbeitsblaetter-title">
+        <div class="content-grid">
+          <div><div class="eyebrow">03 · Arbeitsblätter</div><h2 id="arbeitsblaetter-title">Gedanken aufs Papier.</h2><p>Manchmal hilft es, den nächsten Schritt aufzuschreiben. Hier findest du ein erstes Arbeitsblatt für deinen Lernplan.</p></div>
+          <div class="worksheet">
+            <div class="eyebrow">Arbeitsblatt · Lernplanung</div>
+            <h3>Mein nächster Lernschritt</h3>
+            <p>Halte dein Ziel, deine nächsten Schritte und deine Erfahrungen fest.</p>
+            <a class="button" href="mein-lernplan.html">Arbeitsblatt öffnen <span aria-hidden="true">↗</span></a>
+            <p class="note">Zum Ausdrucken oder handschriftlichen Ausfüllen.</p>
+          </div>
+        </div>
+      </section>
+    </details>
+    <div class="wrap closing"><strong>Der Weg ist das Ziel.</strong><p>Du musst nicht perfekt starten. Fang einfach dort an, wo du gerade bist.</p></div>
+  </main>
+  <footer><div class="wrap">Wegweiser für das Lernen · Schritt für Schritt</div></footer>
+</body>
+</html>

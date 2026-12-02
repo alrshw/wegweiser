@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wissenswertes über Gehirn, Wiederholung und aktives Lernen – mit Fragen zum Nachdenken.">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>Lernen verstehen – Wegweiser für das Lernen</title>
+  <style>
+    :root { color-scheme: light; --ink: #223b38; --muted: #526661; --green: #245c4e; --paper: #f6f5ef; --line: #dce3da; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    .wrap { width: min(1050px, calc(100% - 48px)); margin-inline: auto; }
+    a { color: var(--green); }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #d88a4d; outline-offset: 4px; }
+    header { border-bottom: 1px solid var(--line); }
+    .nav { min-height: 80px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font-weight: 750; line-height: 1.2; letter-spacing: -.03em; }
+    .brand-icon { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; background: var(--green); border-radius: 13px; }
+    .brand-icon svg { width: 32px; height: 32px; }
+    .back { font-size: .9rem; font-weight: 700; text-decoration: none; }
+    .back:hover, .topic-nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .eyebrow { color: var(--green); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { line-height: 1.15; letter-spacing: -.04em; }
+    .intro { padding: 70px 0 50px; }
+    h1 { font-size: clamp(2.8rem, 6vw, 4.5rem); margin: 15px 0 20px; }
+    .intro p { max-width: 700px; font-size: 1.1rem; color: var(--muted); }
+    .topic-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .topic-nav a { padding: 9px 14px; border: 1px solid #cddbd0; border-radius: 999px; background: #fff; font-size: .9rem; font-weight: 650; text-decoration: none; }
+    article { padding: 0 0 16px; scroll-margin-top: 20px; }
+    .topic { border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+    .topic > summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 28px; cursor: pointer; list-style: none; }
+    .topic > summary::-webkit-details-marker { display: none; }
+    .topic > summary::after { content: "+"; flex: 0 0 36px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #e8f0df; color: var(--green); font-size: 1.5rem; line-height: 1; }
+    .topic[open] > summary::after { content: "−"; }
+    .topic > summary:hover h2 { color: var(--green); }
+    h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 8px 0; }
+    .article-lead { color: var(--muted); margin: 0; }
+    .topic .body { max-width: 760px; padding: 8px 28px 30px; }
+    .body h3 { font-size: 1.2rem; letter-spacing: -.025em; margin: 0 0 8px; }
+    .body p { color: var(--muted); margin: 0 0 22px; }
+    figure { margin: 8px 0 26px; padding: 18px; border: 1px solid #dce8d9; border-radius: 15px; background: #f2f7ee; }
+    figure svg { display: block; width: 100%; height: auto; font-family: inherit; }
+    figcaption { margin-top: 12px; color: var(--muted); font-size: .85rem; line-height: 1.5; }
+    .takeaway { padding: 18px 20px; background: #e8f0df; border-radius: 12px; color: var(--ink) !important; }
+    .reflection { padding: 24px; background: white; border: 1px solid var(--line); border-radius: 15px; }
+    .reflection h3 { margin-bottom: 8px; }
+    .reflection p { margin-bottom: 10px; font-size: .92rem; }
+    .reflection ul { margin: 0; padding-left: 1.2em; }
+    .reflection li + li { margin-top: 9px; }
+    .body details { margin-top: 20px; color: var(--muted); font-size: .88rem; }
+    .body summary { color: var(--green); cursor: pointer; font-weight: 700; }
+    .body details ul { padding-left: 1.2em; }
+    .body details li + li { margin-top: 8px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 700px) {
+      .wrap { width: calc(100% - 36px); }
+      .nav { padding: 18px 0; }
+      .intro { padding: 52px 0 38px; }
+      .topic > summary { padding: 20px; }
+      .topic .body { padding: 4px 20px 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="15" stroke="#D7E99D" stroke-width="1.5"/>
+            <path d="M25.8 12.2 22 22l-7.8 5.8L18 18l7.8-5.8Z" fill="#F6F5EF"/>
+            <path d="M14.2 27.8 22 22l-4-4-3.8 9.8Z" fill="#A3C58B"/>
+            <circle cx="20" cy="20" r="1.7" fill="#245C4E"/>
+          </svg>
+        </span>
+        <span>Wegweiser<br>für das Lernen</span>
+      </a>
+      <a class="back" href="index.html#lernen-verstehen">← Zur Startseite</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div class="eyebrow">Wissen für deinen Lernweg</div>
+      <h1>Lernen verstehen.</h1>
+      <p>Was passiert beim Lernen? Warum vergessen wir? Und was hilft dabei, Wissen wieder abzurufen? Hier findest du Erklärungen und Fragen für deinen eigenen Lernweg.</p>
+      <nav class="topic-nav" aria-label="Themen auf dieser Seite">
+        <a href="#gehirn">Das Gehirn</a>
+        <a href="#wiederholen">Vergessen &amp; Wiederholen</a>
+        <a href="#aktiv">Aktives Lernen</a>
+      </nav>
+    </div>
+    <article id="gehirn" aria-labelledby="gehirn-title">
+      <details class="topic">
+        <summary><div><div class="eyebrow">Thema 01</div><h2 id="gehirn-title">Wie lernt unser Gehirn?</h2><p class="article-lead">Lernen verändert nicht von einem Moment auf den anderen alles. Wissen entsteht und festigt sich Schritt für Schritt.</p></div></summary>
+        <div class="body">
+          <h3>Von der Aufmerksamkeit ins Gedächtnis</h3>
+          <p>Jeden Tag begegnen uns viele Eindrücke. Worauf wir unsere Aufmerksamkeit richten, können wir im Arbeitsgedächtnis verarbeiten. Dieser „Arbeitstisch im Kopf“ hat nur begrenzt Platz. Wenn wir neue Informationen verstehen, mit Bekanntem verknüpfen und wieder aufrufen, können sie länger verfügbar bleiben.</p>
+          <h3>Verbindungen verändern sich</h3>
+          <p>Im Gehirn tauschen Nervenzellen über Kontaktstellen, die Synapsen, Signale aus. Beim Lernen verändern sich Netzwerke und Verbindungen. Diese Anpassungsfähigkeit nennt man <strong>Neuroplastizität</strong>. Als Bild kann ein Weg im Wald helfen: Je öfter du ihn bewusst entlanggehst, desto vertrauter wird er dir.</p>
+          <figure>
+            <svg viewBox="0 0 440 250" role="img" aria-labelledby="synapse-titel synapse-text">
+              <title id="synapse-titel">Zwei Nervenzellen und ihre Verbindung</title>
+              <desc id="synapse-text">Ein elektrisches Signal läuft entlang des Fortsatzes der ersten Nervenzelle zu einer Synapse. Dort können Botenstoffe die Signalübertragung zur zweiten Nervenzelle ermöglichen. Der Bereich der Synapse ist stark vergrößert und vereinfacht dargestellt.</desc>
+              <text x="220" y="23" text-anchor="middle" fill="#526661" font-size="15" font-weight="700">Signalrichtung</text>
+              <path d="M142 32h150m-8-6 8 6-8 6" fill="none" stroke="#658b6d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <g fill="none" stroke="#679074" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M60 106 39 85 25 80M39 85 35 65M58 120 31 130 19 124M31 130 26 148M65 136 48 155 43 171"/>
+                <path d="M334 105 316 86 301 78M316 86 316 65M333 127 309 140 298 136M309 140 308 157M365 104 382 85 396 81M382 85 383 65M367 131 385 149 401 153M385 149 383 167"/>
+              </g>
+              <circle cx="79" cy="120" r="26" fill="#d7e99d" stroke="#245c4e" stroke-width="3"/>
+              <circle cx="79" cy="120" r="9" fill="#91b488"/>
+              <path d="M105 120h91" fill="none" stroke="#245c4e" stroke-width="6" stroke-linecap="round"/>
+              <path d="M137 111h27m-6-5 6 5-6 5" fill="none" stroke="#245c4e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M196 105c15 0 23 6 23 15s-8 15-23 15Z" fill="#a3c58b" stroke="#245c4e" stroke-width="2"/>
+              <path d="M245 105c-12 0-19 6-19 15s7 15 19 15" fill="#f3d9b8" stroke="#b37c68" stroke-width="2"/>
+              <circle cx="221" cy="112" r="2.5" fill="#b37c68"/>
+              <circle cx="223" cy="120" r="2.5" fill="#b37c68"/>
+              <circle cx="221" cy="128" r="2.5" fill="#b37c68"/>
+              <path d="M245 120h78" fill="none" stroke="#679074" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="348" cy="120" r="25" fill="#d7e99d" stroke="#245c4e" stroke-width="3"/>
+              <circle cx="348" cy="120" r="9" fill="#91b488"/>
+              <text x="79" y="200" text-anchor="middle" fill="#223b38" font-size="15" font-weight="700">Nervenzelle 1</text>
+              <text x="348" y="200" text-anchor="middle" fill="#223b38" font-size="15" font-weight="700">Nervenzelle 2</text>
+              <path d="M220 141v22" stroke="#b37c68" stroke-width="1.5"/>
+              <text x="220" y="181" text-anchor="middle" fill="#8d5c4d" font-size="15" font-weight="700">Synapse</text>
+              <text x="220" y="221" text-anchor="middle" fill="#526661" font-size="14">Punkte = Botenstoffe</text>
+            </svg>
+            <figcaption>Vereinfacht und nicht maßstabsgetreu: Ein elektrisches Signal läuft durch die erste Nervenzelle. An einer chemischen Synapse können Botenstoffe das Signal an die nächste Zelle weitergeben.</figcaption>
+          </figure>
+          <h3>Übung kann Verbindungen stärken</h3>
+          <p>Wenn du etwas wiederholt verstehst, übst und aus dem Gedächtnis abrufst, können sich Verbindungen in den beteiligten Netzwerken verändern. Mit der Zeit kann dir der Lernstoff vertrauter werden und du kannst dich sicherer fühlen. Das geschieht nicht bei jeder Wiederholung automatisch oder für alle im gleichen Tempo.</p>
+          <figure>
+            <svg viewBox="0 0 440 325" role="img" aria-labelledby="uebung-titel uebung-text">
+              <title id="uebung-titel">Üben kann Verbindungen stärken</title>
+              <desc id="uebung-text">Drei schematische Darstellungen zeigen gleich große Nervenzellen. Die Verbindung zwischen ihnen wird als bildlicher Vergleich zunehmend kräftiger dargestellt: neu lernen, wiederholt üben und sicherer abrufen. Die Linienbreite steht für eine mögliche Veränderung der Verbindung, nicht für das Wachstum der Nervenzellen oder eine garantierte Wirkung jeder Übung.</desc>
+              <rect x="14" y="12" width="412" height="90" rx="14" fill="#ffffff" stroke="#d4e2d2"/>
+              <text x="34" y="38" fill="#245c4e" font-size="16" font-weight="700">1 · Neu lernen</text>
+              <text x="34" y="59" fill="#526661" font-size="14">Der Inhalt ist noch ungewohnt.</text>
+              <circle cx="296" cy="69" r="13" fill="#d7e99d" stroke="#658b6d" stroke-width="2"/>
+              <path d="M309 69h66" stroke="#9ebaa2" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+              <circle cx="388" cy="69" r="13" fill="#d7e99d" stroke="#658b6d" stroke-width="2"/>
+              <rect x="14" y="117" width="412" height="90" rx="14" fill="#ffffff" stroke="#d4e2d2"/>
+              <text x="34" y="143" fill="#245c4e" font-size="16" font-weight="700">2 · Wiederholt üben</text>
+              <text x="34" y="164" fill="#526661" font-size="14">Du beschäftigst dich erneut damit.</text>
+              <circle cx="296" cy="174" r="13" fill="#d7e99d" stroke="#658b6d" stroke-width="2"/>
+              <path d="M309 174h66" stroke="#77a17e" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="388" cy="174" r="13" fill="#d7e99d" stroke="#658b6d" stroke-width="2"/>
+              <rect x="14" y="222" width="412" height="90" rx="14" fill="#e1edd4" stroke="#c6d9c6"/>
+              <text x="34" y="248" fill="#245c4e" font-size="16" font-weight="700">3 · Sicherer abrufen</text>
+              <text x="34" y="269" fill="#526661" font-size="14">Vieles kann vertrauter werden.</text>
+              <circle cx="296" cy="279" r="13" fill="#d7e99d" stroke="#245c4e" stroke-width="2"/>
+              <path d="M309 279h66" stroke="#245c4e" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="388" cy="279" r="13" fill="#d7e99d" stroke="#245c4e" stroke-width="2"/>
+            </svg>
+            <figcaption>Ein Bild für mögliche Veränderungen beim Lernen: Die dickere Linie steht für eine stärkere Verbindung. Sie bedeutet nicht, dass die Nervenzellen selbst dicker werden.</figcaption>
+          </figure>
+          <h3>Auch Schlaf hilft beim Lernen</h3>
+          <p>Nach dem Lernen verarbeitet und festigt das Gehirn Informationen weiter. Schlaf unterstützt diese Gedächtnisfestigung. Regelmäßige Erholung und ausreichend Schlaf gehören deshalb zum Lernen dazu.</p>
+          <h3>Keine festen „Lerntypen“</h3>
+          <p>Du musst dich nicht auf einen einzigen angeblichen Lerntyp festlegen. Ob ein Text, ein Bild, eine Erklärung oder eine Übungsaufgabe hilft, hängt auch vom Thema und deinem Vorwissen ab. Verschiedene passende Zugänge auszuprobieren kann sinnvoll sein.</p>
+          <p class="takeaway"><strong>Gut zu wissen:</strong> Aufmerksamkeit, Vorwissen, Übung und Erholung spielen beim Lernen zusammen. Schwierigkeiten bedeuten nicht, dass du „nicht lernen kannst“.</p>
+          <div class="reflection">
+            <h3>Fragen zum Nachdenken</h3><p>Du kannst die Fragen für dich beantworten – es gibt keine Abgabe.</p>
+            <ul>
+              <li>Wann fühlt sich mein Kopf beim Lernen besonders voll an? Was lenkt mich dabei ab?</li>
+              <li>Welcher Lernstoff fühlt sich für mich noch wie ein neuer Weg an – und welcher schon vertrauter?</li>
+              <li>Wie sehen meine Lernzeiten und mein Schlaf vor einer Klassenarbeit aus?</li>
+              <li>Welche Vorstellung über mein Lernen möchte ich einmal hinterfragen?</li>
+            </ul>
+          </div>
+          <details><summary>Quellen und Weiterlesen</summary>
+            <ul>
+              <li>Diekelmann &amp; Born (2010): <a href="https://doi.org/10.1038/nrn2762">The memory function of sleep</a>. Überblick zum Zusammenhang von Schlaf und Gedächtnis.</li>
+              <li>Pashler u. a. (2008): <a href="https://pubmed.ncbi.nlm.nih.gov/26162104/">Learning Styles: Concepts and Evidence</a>. Zur fehlenden Evidenz für feste Lerntypen.</li>
+            </ul>
+          </details>
+        </div>
+      </details>
+    </article>
+    <article id="wiederholen" aria-labelledby="wiederholen-title">
+      <details class="topic">
+        <summary><div><div class="eyebrow">Thema 02</div><h2 id="wiederholen-title">Vergessen und Wiederholen</h2><p class="article-lead">Etwas zu vergessen ist normal. Mit mehreren Lerngelegenheiten kannst du dir Wissen langfristig besser zugänglich machen.</p></div></summary>
+        <div class="body">
+          <h3>Warum vergessen wir?</h3>
+          <p>Nach dem Lernen ist nicht alles dauerhaft abrufbar. Hermann Ebbinghaus untersuchte das Vergessen anhand von sinnlosen Silben. Die bekannte Vergessenskurve veranschaulicht, dass Erinnerungen mit der Zeit schwächer werden können. Wie schnell das geschieht, hängt unter anderem vom Inhalt und davon ab, wie gelernt wurde.</p>
+          <figure>
+            <svg viewBox="0 0 440 270" role="img" aria-labelledby="kurve-titel kurve-text">
+              <title id="kurve-titel">Vergessen und Wiederholen: eine schematische Darstellung</title>
+              <desc id="kurve-text">Die gestrichelte Linie zeigt eine abnehmende Erinnerung ohne Wiederholung. Die durchgezogene Linie zeigt beispielhaft, wie die Erinnerung nach Wiederholungen ansteigen und anschließend langsamer abnehmen kann. Die Darstellung enthält keine Messwerte.</desc>
+              <text x="38" y="21" fill="#526661" font-size="15" font-weight="700">Erinnerung</text>
+              <path d="M48 32v163h350" fill="none" stroke="#789085" stroke-width="1.5"/>
+              <text x="398" y="216" text-anchor="end" fill="#526661" font-size="15" font-weight="700">Zeit →</text>
+              <path d="M49 50 C80 115 115 149 155 164 S275 181 389 184" fill="none" stroke="#b37c68" stroke-width="3" stroke-dasharray="7 6"/>
+              <path d="M49 50 C75 95 95 110 120 118 L120 70 C145 85 170 94 195 98 L195 60 C220 70 245 77 270 80 L270 52 C310 60 350 65 389 67" fill="none" stroke="#245c4e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="120" cy="70" r="5" fill="#245c4e"/>
+              <circle cx="195" cy="60" r="5" fill="#245c4e"/>
+              <circle cx="270" cy="52" r="5" fill="#245c4e"/>
+              <text x="48" y="242" fill="#245c4e" font-size="14" font-weight="700">● Mit Wiederholung</text>
+              <text x="230" y="242" fill="#8d5c4d" font-size="14" font-weight="700">– – Ohne Wiederholung</text>
+            </svg>
+            <figcaption>Die Punkte markieren Wiederholungen. Das Beispiel zeigt, wie sie das Erinnern verbessern können. Der tatsächliche Verlauf ist unterschiedlich; die Kurven sind keine Messwerte oder festen Zeitabstände.</figcaption>
+          </figure>
+          <h3>Wiederholen mit Abstand</h3>
+          <p>Statt alles kurz vor einer Klassenarbeit auf einmal zu lernen, kann es helfen, die Lernzeit auf mehrere Tage zu verteilen. So begegnest du dem Stoff wiederholt und kannst feststellen, was schon sitzt und was noch Übung braucht. Eine bestimmte Anzahl von Tagen ist dabei kein allgemeingültiger Zeitplan.</p>
+          <h3>Ein Plan für den Alltag</h3>
+          <p>Wenn ein Termin bekannt ist, kannst du rückwärts planen: Teile den Stoff in überschaubare Abschnitte und verteile mehrere kurze Lernzeiten bis zur Arbeit. Bei Vokabeln können Karteikarten helfen: Schwierige Wörter siehst du häufiger, sichere Wörter mit größeren Abständen wieder.</p>
+          <p class="takeaway"><strong>Gut zu wissen:</strong> Wiederholen ist besonders hilfreich, wenn du versuchst, dich zunächst ohne Vorlage zu erinnern und deine Antwort danach überprüfst.</p>
+          <div class="reflection">
+            <h3>Fragen zum Nachdenken</h3><p>Du kannst die Fragen für dich beantworten – es gibt keine Abgabe.</p>
+            <ul>
+              <li>Wann beginne ich normalerweise vor einer Klassenarbeit mit dem Lernen?</li>
+              <li>Was weiß ich einige Zeit nach einer Arbeit noch vom Stoff?</li>
+              <li>Was macht es mir schwer, früher in kleinen Etappen anzufangen?</li>
+              <li>Wie könnte ein realistischer Wiederholungsplan für meine nächste Arbeit aussehen?</li>
+            </ul>
+          </div>
+          <details><summary>Quellen und Weiterlesen</summary>
+            <ul>
+              <li>Murre &amp; Dros (2015): <a href="https://doi.org/10.1371/journal.pone.0120644">Replication and Analysis of Ebbinghaus’ Forgetting Curve</a>. Zur Vergessenskurve und ihrer Untersuchung.</li>
+              <li>Dunlosky u. a. (2013): <a href="https://pubmed.ncbi.nlm.nih.gov/26173288/">Improving Students’ Learning With Effective Learning Techniques</a>. Übersicht zu verteiltem Lernen und Selbsttests.</li>
+            </ul>
+          </details>
+        </div>
+      </details>
+    </article>
+    <article id="aktiv" aria-labelledby="aktiv-title">
+      <details class="topic">
+        <summary><div><div class="eyebrow">Thema 03</div><h2 id="aktiv-title">Aktiv statt passiv lernen</h2><p class="article-lead">Etwas wiederzuerkennen fühlt sich vertraut an. Ob du es auch selbst erklären kannst, zeigt sich oft erst ohne Vorlage.</p></div></summary>
+        <div class="body">
+          <h3>Die Vertrautheitsfalle</h3>
+          <p>Wenn du einen Text mehrmals liest oder eine Lösung anschaust, kommt dir vieles bekannt vor. Das ist ein guter Einstieg, aber Vertrautheit bedeutet nicht automatisch, dass du den Inhalt später selbst abrufen oder anwenden kannst.</p>
+          <h3>Wissen selbst abrufen</h3>
+          <p>Beim aktiven Abrufen versuchst du, dich ohne Vorlage an etwas zu erinnern: Du erklärst einen Begriff, beantwortest eine Frage oder löst eine Aufgabe selbst. Anschließend vergleichst du mit deinen Unterlagen und verbesserst Fehler. Diese Form des Übens wird auch <strong>Testeffekt</strong> oder „Retrieval Practice“ genannt.</p>
+          <figure>
+            <svg viewBox="0 0 440 262" role="img" aria-labelledby="abruf-titel abruf-text">
+              <title id="abruf-titel">Wiedererkennen und aktives Abrufen im Vergleich</title>
+              <desc id="abruf-text">Oben liegt ein offenes Buch: Beim Lesen kommt der Inhalt bekannt vor. Unten steht eine Person vor einer Frage: Ohne Vorlage erklärt sie, woran sie sich erinnert. Anschließend wird die Antwort mit den Unterlagen überprüft.</desc>
+              <rect x="12" y="10" width="416" height="94" rx="15" fill="#ffffff" stroke="#d4e2d2"/>
+              <circle cx="69" cy="57" r="36" fill="#f8e9d8"/>
+              <path d="M44 43c9-3 17-2 25 3 8-5 16-6 25-3v29c-9-3-17-2-25 3-8-5-16-6-25-3V43Z" fill="#ffffff" stroke="#b37c68" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M69 46v29M50 50c5-1 9 0 13 2m-13 5c5-1 9 0 13 2m12-7c4-2 8-3 13-2m-13 9c4-2 8-3 13-2" fill="none" stroke="#b37c68" stroke-width="2" stroke-linecap="round"/>
+              <text x="125" y="47" fill="#223b38" font-size="18" font-weight="700">Wiedererkennen</text>
+              <text x="125" y="70" fill="#526661" font-size="15">„Das kommt mir bekannt vor.“</text>
+              <path d="M220 106v19m-6-6 6 6 6-6" fill="none" stroke="#658b6d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="12" y="128" width="416" height="94" rx="15" fill="#e1edd4" stroke="#c6d9c6"/>
+              <circle cx="69" cy="175" r="36" fill="#cfe2b9"/>
+              <circle cx="57" cy="171" r="10" fill="#ffffff" stroke="#245c4e" stroke-width="2"/>
+              <path d="M41 197c1-10 7-15 16-15s15 5 16 15" fill="#ffffff" stroke="#245c4e" stroke-width="2" stroke-linecap="round"/>
+              <path d="M75 151h17a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H84l-6 5v-5h-3a6 6 0 0 1-6-6v-12a6 6 0 0 1 6-6Z" fill="#ffffff" stroke="#245c4e" stroke-width="2" stroke-linejoin="round"/>
+              <text x="83" y="169" text-anchor="middle" fill="#245c4e" font-size="17" font-weight="700">?</text>
+              <text x="125" y="164" fill="#223b38" font-size="18" font-weight="700">Aktiv abrufen</text>
+              <text x="125" y="187" fill="#526661" font-size="15">„Was kann ich selbst erklären?“</text>
+              <text x="220" y="249" text-anchor="middle" fill="#245c4e" font-size="15" font-weight="700">Danach: Antwort überprüfen und ergänzen</text>
+            </svg>
+            <figcaption>Lesen hilft beim Einstieg. Wenn du anschließend ohne Vorlage antwortest und deine Antwort überprüfst, erkennst du besser, was du schon weißt.</figcaption>
+          </figure>
+          <h3>So kann das aussehen</h3>
+          <p>Eine Karteikarte kann vorne eine klare Frage und hinten eine Antwort enthalten. Versuche zuerst, die Antwort selbst zu formulieren; dann drehst du die Karte um und überprüfst sie. Bei Mathe kann eine selbst gelöste Aufgabe zeigen, ob du den Rechenweg wirklich anwenden kannst. Auch jemandem etwas in eigenen Worten zu erklären macht offene Fragen sichtbar.</p>
+          <p class="takeaway"><strong>Gut zu wissen:</strong> Aktives Abrufen kann sich anstrengender anfühlen als Lesen. Wenn dir etwas nicht einfällt, helfen ein Blick in die Unterlagen und ein neuer Versuch.</p>
+          <div class="reflection">
+            <h3>Fragen zum Nachdenken</h3><p>Du kannst die Fragen für dich beantworten – es gibt keine Abgabe.</p>
+            <ul>
+              <li>Welche Inhalte kamen mir schon einmal vertraut vor, obwohl ich sie noch nicht frei erklären konnte?</li>
+              <li>Welche meiner bisherigen Lerngewohnheiten bestehen vor allem aus Lesen oder Markieren?</li>
+              <li>Wann habe ich zuletzt versucht, ein Thema ohne Heft in eigenen Worten zu erklären?</li>
+              <li>Welche Möglichkeit zum aktiven Abrufen möchte ich bei einem Fach ausprobieren?</li>
+            </ul>
+          </div>
+          <details><summary>Quellen und Weiterlesen</summary>
+            <ul>
+              <li>Roediger &amp; Karpicke (2006): <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">Test-Enhanced Learning</a>. Eine Studie zum Abrufen von Wissen.</li>
+              <li>Dunlosky u. a. (2013): <a href="https://pubmed.ncbi.nlm.nih.gov/26173288/">Improving Students’ Learning With Effective Learning Techniques</a>. Übersicht zu Lernmethoden.</li>
+            </ul>
+          </details>
+        </div>
+      </details>
+    </article>
+  </main>
+  <footer><div class="wrap">Wegweiser für das Lernen · Der Weg ist das Ziel.</div></footer>
+  <script>
+    function openTopic(id) {
+      const article = document.getElementById(id);
+      const topic = article?.querySelector(':scope > details.topic');
+      if (topic) topic.open = true;
+      return topic ? article : null;
+    }
+
+    document.querySelectorAll('.topic-nav a').forEach((link) => {
+      link.addEventListener('click', () => openTopic(link.hash.slice(1)));
+    });
+    window.addEventListener('hashchange', () => openTopic(location.hash.slice(1)));
+    const linkedTopic = openTopic(location.hash.slice(1));
+    if (linkedTopic) requestAnimationFrame(() => linkedTopic.scrollIntoView());
+  </script>
+</body>
+</html>

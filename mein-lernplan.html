@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mein nächster Lernschritt – Wegweiser für das Lernen</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #223b38; background: #f6f5ef; font: 16px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .toolbar { width: min(210mm, calc(100% - 32px)); margin: 24px auto 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+    .toolbar a { color: #245c4e; font-weight: 700; }
+    button { border: 0; border-radius: 8px; padding: 12px 18px; color: white; background: #245c4e; font: inherit; font-weight: 700; cursor: pointer; }
+    button:hover { background: #193f36; }
+    :focus-visible { outline: 3px solid #d88a4d; outline-offset: 3px; }
+    main { width: min(210mm, calc(100% - 32px)); margin: 0 auto 32px; padding: 16mm 18mm; background: white; box-shadow: 0 4px 30px #223b3818; }
+    .brand { color: #245c4e; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    h1 { margin: 8px 0; font-size: 2rem; line-height: 1.15; letter-spacing: -.04em; }
+    .intro { margin: 0 0 20px; color: #526661; }
+    .meta { display: flex; flex-wrap: wrap; gap: 16px 30px; margin-bottom: 24px; font-size: .9rem; }
+    .meta span { flex: 1; min-width: 145px; border-bottom: 1px solid #aebdb4; padding-bottom: 5px; }
+    section { margin-top: 18px; }
+    h2 { margin: 0 0 5px; color: #245c4e; font-size: 1rem; }
+    section p { margin: 0 0 6px; font-size: .89rem; color: #526661; }
+    .lines { background: repeating-linear-gradient(to bottom, transparent 0, transparent 27px, #c8d4cd 28px, transparent 29px); }
+    .lines.two { height: 58px; }
+    .lines.three { height: 87px; }
+    .motto { margin: 26px 0 0; font-weight: 700; color: #52745c; font-size: .9rem; }
+    @media (max-width: 600px) { main { padding: 24px; } h1 { font-size: 1.7rem; } }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: white; }
+      .toolbar { display: none; }
+      main { width: auto; margin: 0; padding: 0; box-shadow: none; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html#weitere-ideen">← Zurück zur Startseite</a>
+    <button type="button" onclick="window.print()">Arbeitsblatt drucken</button>
+  </div>
+  <main>
+    <div class="brand">Wegweiser für das Lernen</div>
+    <h1>Mein nächster Lernschritt</h1>
+    <p class="intro">Ein kleiner Plan hilft dir, anzufangen und deinen Weg im Blick zu behalten.</p>
+    <div class="meta"><span>Name:</span><span>Datum:</span></div>
+    <section>
+      <h2>1. Mein Ziel</h2>
+      <p>Was möchtest du lernen oder erledigen? Formuliere dein Ziel möglichst genau.</p>
+      <div class="lines two" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h2>2. Meine nächsten Schritte</h2>
+      <p>Was machst du zuerst? Welche weiteren Schritte helfen dir?</p>
+      <div class="lines three" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h2>3. Meine Zeit und meine Unterstützung</h2>
+      <p>Wann lernst du? Was brauchst du dafür – und wer kann dir bei Fragen helfen?</p>
+      <div class="lines two" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h2>4. Mein Rückblick</h2>
+      <p>Was hat gut geklappt? Was möchtest du beim nächsten Mal ausprobieren?</p>
+      <div class="lines three" aria-hidden="true"></div>
+    </section>
+    <p class="motto">Der Weg ist das Ziel.</p>
+  </main>
+</body>
+</html>
